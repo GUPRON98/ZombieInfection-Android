@@ -1,0 +1,86 @@
+.class public final La;
+.super Ljava/lang/Object;
+
+
+# static fields
+.field public static a:I
+
+.field public static a:Z
+
+.field public static b:I
+
+.field public static b:Z
+
+.field public static c:I
+
+.field public static c:Z
+
+.field public static d:Z
+
+.field public static e:Z
+
+.field public static f:Z
+
+.field public static g:Z
+
+.field public static h:Z
+
+.field public static i:Z
+
+.field public static j:Z
+
+.field public static k:Z
+
+.field public static l:Z
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 2
+
+    const/4 v0, 0x1
+
+    sput-boolean v0, La;->a:Z
+
+    const/4 v1, 0x2
+
+    sput v1, La;->a:I
+
+    const/4 v1, 0x0
+
+    sput v1, La;->b:I
+
+    sput-boolean v0, La;->b:Z
+
+    sput-boolean v0, La;->c:Z
+
+    sput-boolean v1, La;->d:Z
+
+    sput-boolean v1, La;->e:Z
+
+    sput v0, La;->c:I
+
+    sput-boolean v1, La;->f:Z
+
+    sput-boolean v1, La;->g:Z
+
+    sput-boolean v0, La;->h:Z
+
+    sput-boolean v1, La;->i:Z
+
+    sput-boolean v1, La;->j:Z
+
+    sput-boolean v1, La;->k:Z
+
+    sput-boolean v0, La;->l:Z
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
